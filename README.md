@@ -34,7 +34,7 @@ A saved draft that no longer parses falls back to that example. The broken copy 
 
 ## Self-hosting
 
-Node 26 or newer, and pnpm 12. There is no `.env`.
+There is no `.env`.
 
 ```
 pnpm install
