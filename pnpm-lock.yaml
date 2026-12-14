@@ -195,8 +195,8 @@ importers:
         specifier: ^5.3.1
         version: 5.3.1
       '@fontsource-variable/material-symbols-rounded':
-        specifier: ^5.3.12
-        version: 5.3.12
+        specifier: ^5.3.13
+        version: 5.3.13
       '@icons-pack/react-simple-icons':
         specifier: ^13.16.0
         version: 13.16.0(react@19.3.1)
@@ -252,8 +252,8 @@ packages:
   '@fontsource-variable/geist@5.3.1':
     resolution: {integrity: sha512-s87HOQJ5W0CjbcUleorSPFCZHs/P8i/a3Pl/OWU6U0LAKJAY01HuwVe2JRshu0agZCQnuf8SYDZDp0RuBWN38w==}
 
-  '@fontsource-variable/material-symbols-rounded@5.3.12':
-    resolution: {integrity: sha512-DNnsftareu3Knf6ooMeE4IrYMwjnIsJAYQSe+7wPyinWGhpL/54AmqxGg1HTWbHL0zPh9TZUg4kZxEvfFeqD4Q==}
+  '@fontsource-variable/material-symbols-rounded@5.3.13':
+    resolution: {integrity: sha512-28HRa168hCQWBaHXFv61R+zZG6J/61lN5FEPayJ/cqAuXxjIJqa73qgzFwvnxWXv9Ob9ykMew5aQKG7P8qW5yg==}
 
   '@icons-pack/react-simple-icons@13.16.0':
     resolution: {integrity: sha512-LOs+OW7CawzA+P6btA2XUQI4vWfAZ17t1b8GoPJjRXCHZN0cVuWJSvMdWjQZzgdgDl/PYJ0NTeGxUwnAmoLpuw==}
@@ -1233,7 +1233,7 @@ snapshots:
 
   '@fontsource-variable/geist@5.3.1': {}
 
-  '@fontsource-variable/material-symbols-rounded@5.3.12': {}
+  '@fontsource-variable/material-symbols-rounded@5.3.13': {}
 
   '@icons-pack/react-simple-icons@13.16.0(react@19.3.1)':
     dependencies:
