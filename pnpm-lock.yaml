@@ -189,11 +189,11 @@ importers:
   .:
     dependencies:
       '@fontsource-variable/geist':
-        specifier: ^6.0.0
-        version: 6.0.0
+        specifier: ^6.0.1
+        version: 6.0.1
       '@fontsource-variable/geist-mono':
-        specifier: ^6.0.0
-        version: 6.0.0
+        specifier: ^6.0.1
+        version: 6.0.1
       '@fontsource-variable/material-symbols-rounded':
         specifier: ^6.0.0
         version: 6.0.0
@@ -207,8 +207,8 @@ importers:
         specifier: ^19.3.1
         version: 19.3.1(react@19.3.1)
       simple-icons:
-        specifier: ^16.41.0
-        version: 16.41.0
+        specifier: ^16.42.0
+        version: 16.42.0
     devDependencies:
       '@tailwindcss/vite':
         specifier: ^4.3.5
@@ -246,11 +246,11 @@ importers:
 
 packages:
 
-  '@fontsource-variable/geist-mono@6.0.0':
-    resolution: {integrity: sha512-xdi6aauEbw+BpLHJbgjR3Q1nV1cuCeXMmYW+UWIGYGjFFPd4/dRkLJsQrRS5i2Oz/8wpGs+He7+KM2KcvAWMQw==}
+  '@fontsource-variable/geist-mono@6.0.1':
+    resolution: {integrity: sha512-Co7agl6kVwqt2vxr8w+FNJ00PeGAwctARJOR4zEVJfQwRxIl88ZZ65CmnUhDABkdnWKF3JLh1hLUYXQCiBc8JA==}
 
-  '@fontsource-variable/geist@6.0.0':
-    resolution: {integrity: sha512-c4kbxQHB3wrKnYqGk1TiaSLDe6UifVRBAEGjAYRHBBqNdTQDjC2CMbC7YWqkvpXh04NjxXfNAV1/8SoQZ0gQQg==}
+  '@fontsource-variable/geist@6.0.1':
+    resolution: {integrity: sha512-4/ativG71vj54y7bqfHT6PvSzTmKAIQSg8h9ESi0PeSIdCzwrlrcGW/H9P3yE9UkJ3V1ef6U5XSqrZyKzYzgYw==}
 
   '@fontsource-variable/material-symbols-rounded@6.0.0':
     resolution: {integrity: sha512-M4TYBO46fYNorq34wIKz8QIqInUTW9LWpfnfTDEU1F9+ORgVmNp8KjjLYA6gArkCuMD56IdXOsrxm0ZPslKUFg==}
@@ -1098,8 +1098,8 @@ packages:
   scheduler@0.28.0:
     resolution: {integrity: sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw==}
 
-  simple-icons@16.41.0:
-    resolution: {integrity: sha512-29nOUWjDlGmcPn2IOPbYRsvDDPnQgtI3WHv2Fm/BD4eVe8rtdf+h07v4rAEco0B/jx9H3vsFjPbKZzrbzs/xbQ==}
+  simple-icons@16.42.0:
+    resolution: {integrity: sha512-GhPr3w9sJV0Wi8zf/AKqy3or4MD1JB5V1q3EppENndNs642JYj04eqGXTFDziFTGmcJUVNQ/ylszEjbjceFn5w==}
     engines: {node: '>=0.12.18'}
 
   source-map-js@1.2.2:
@@ -1235,9 +1235,9 @@ packages:
 
 snapshots:
 
-  '@fontsource-variable/geist-mono@6.0.0': {}
+  '@fontsource-variable/geist-mono@6.0.1': {}
 
-  '@fontsource-variable/geist@6.0.0': {}
+  '@fontsource-variable/geist@6.0.1': {}
 
   '@fontsource-variable/material-symbols-rounded@6.0.0': {}
 
@@ -1783,7 +1783,7 @@ snapshots:
 
   scheduler@0.28.0: {}
 
-  simple-icons@16.41.0: {}
+  simple-icons@16.42.0: {}
 
   source-map-js@1.2.2: {}
 
