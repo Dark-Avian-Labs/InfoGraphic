@@ -18,8 +18,8 @@
     "validate": "node run-quality-checks.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/geist": "^6.0.1",
-    "@fontsource-variable/geist-mono": "^6.0.1",
+    "@fontsource-variable/geist": "^6.0.2",
+    "@fontsource-variable/geist-mono": "^6.0.2",
     "@fontsource-variable/material-symbols-rounded": "^6.0.0",
     "@icons-pack/react-simple-icons": "^13.16.0",
     "react": "^19.3.1",
